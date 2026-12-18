@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Vexa",
+    "slug": "vexa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F172A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0F172A"
+      }
+    },
+    "plugins": [
+      "expo-asset",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Vexa necesita la cámara para escanear códigos de producto."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Vexa usa tu ubicación para mostrar el clima de tu zona."
+        }
+      ]
+    ]
+  }
+}

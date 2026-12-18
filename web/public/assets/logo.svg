@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="vexaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B4D3E"/>
+      <stop offset="100%" stop-color="#13211B"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="44" fill="url(#vexaBg)"/>
+  <rect x="12" y="12" width="176" height="176" rx="34" fill="none" stroke="#8FBFA8" stroke-opacity="0.35" stroke-width="2.5"/>
+  <path d="M52 54 L100 146 L148 54 L126 54 L100 108 L74 54 Z" fill="#F7F5F0"/>
+  <path d="M84 54 L100 86 L116 54 Z" fill="#8FBFA8"/>
+</svg>
